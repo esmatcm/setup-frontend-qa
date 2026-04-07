@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -e
+SKILL_DIR="$HOME/.claude/skills/setup-frontend-qa"
+mkdir -p "$SKILL_DIR"
+cp "$(dirname "$0")/SKILL.md" "$SKILL_DIR/SKILL.md"
+echo ""
+echo "Installed: $SKILL_DIR/SKILL.md"
+echo ""
+echo "Usage: Open Claude Code in any frontend project and type:"
+echo "  /setup-frontend-qa"
+echo ""
+echo "This will install and configure:"
+echo "  - Playwright browser automation"
+echo "  - AI visual testing (8 sub-agents)"
+echo "  - Auto-trigger on frontend file changes"
+echo "  - Closed-loop: code -> test -> AI validate -> auto-fix -> re-test"
+echo ""
